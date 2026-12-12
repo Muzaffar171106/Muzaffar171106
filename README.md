@@ -1,16 +1,16 @@
-## Hi there 👋
+![Muzaffar · Flutter developer](./profile-banner.svg)
 
-<!--
-**Muzaffar171106/Muzaffar171106** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Salom! I build mobile apps with Flutter and write the APIs that power them.
 
-Here are some ideas to get you started:
+## ReLibrary
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+A library app for browsing a book catalog. The Flutter client handles sign-in and book details, while the API keeps track of books, authors, and categories.
+
+| Explore the code | Built with |
+| --- | --- |
+| [Mobile app ↗](https://github.com/Muzaffar171106/reLibrary_flutter) | Flutter · Dart · Riverpod |
+| [Library API ↗](https://github.com/Muzaffar171106/reLIbrary_backend) | Node.js · Express · Prisma · PostgreSQL |
+
+### Dart notebook
+
+I use small examples to explore how design patterns work in Dart. [Browse the pattern implementations ↗](https://github.com/Muzaffar171106/patterns-temp)
