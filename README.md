@@ -1,16 +1,11 @@
 ![Muzaffar · Flutter developer](./profile-banner.svg)
 
-Salom! I build mobile apps with Flutter and write the APIs that power them.
+Salom! I build Flutter apps and the APIs behind them. ReLibrary brings both sides together in one book catalog.
 
-## ReLibrary
+[![ReLibrary · Explore the mobile book catalog](./relibrary-cover.svg)](https://github.com/Muzaffar171106/reLibrary_flutter)
 
-A library app for browsing a book catalog. The Flutter client handles sign-in and book details, while the API keeps track of books, authors, and categories.
+**[Explore the Flutter app ↗](https://github.com/Muzaffar171106/reLibrary_flutter)** · Sign-in, book listings, and detail screens with Riverpod.
 
-| Explore the code | Built with |
-| --- | --- |
-| [Mobile app ↗](https://github.com/Muzaffar171106/reLibrary_flutter) | Flutter · Dart · Riverpod |
-| [Library API ↗](https://github.com/Muzaffar171106/reLIbrary_backend) | Node.js · Express · Prisma · PostgreSQL |
+**[Explore the API ↗](https://github.com/Muzaffar171106/reLIbrary_backend)** · Books, authors, and categories with Express, Prisma, and PostgreSQL.
 
-### Dart notebook
-
-I use small examples to explore how design patterns work in Dart. [Browse the pattern implementations ↗](https://github.com/Muzaffar171106/patterns-temp)
+[![Design patterns in Dart · Open the code notebook](./dart-patterns.svg)](https://github.com/Muzaffar171106/patterns-temp)
